@@ -1,0 +1,52 @@
+{
+  "name": "aster-personal-workspace",
+  "description": "A local desktop workspace for Ollama and cloud AI providers",
+  "private": true,
+  "version": "1.0.0",
+  "author": "Aster contributors",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k \"vite --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && electron .\"",
+    "start": "electron .",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "build:desktop": "vite build",
+    "build:icon": "node scripts/build-icon.cjs",
+    "package:win": "npm run build && npm run build:icon && electron-builder --win --x64"
+  },
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "mammoth": "^1.13.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1"
+  },
+  "build": {
+    "appId": "local.aster.workspace",
+    "productName": "Aster",
+    "directories": {
+      "output": "release-published"
+    },
+    "files": ["dist/**/*", "electron/**/*", "brand/**/*", "package.json"],
+    "win": {"icon":"brand/aster.ico","target":[{"target":"nsis","arch":["x64"]},{"target":"portable","arch":["x64"]}]},
+    "nsis": {"oneClick":false,"allowToChangeInstallationDirectory":true,"createDesktopShortcut":true,"createStartMenuShortcut":true}
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "wait-on": "^9.5.1"
+  }
+}

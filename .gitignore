@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+frontend/release/
+frontend/release-published/
+frontend/.env*
+frontend/*.sqlite*
+frontend/*.db*
+.DS_Store
+Thumbs.db
+docs/screenshots/settings.jpg

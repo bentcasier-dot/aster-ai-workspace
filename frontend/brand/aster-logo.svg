@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">Aster</title>
+  <rect x="4" y="8" width="144" height="144" rx="32" fill="#E87532"/>
+  <path d="M76 33 123 126h-22l-10-22H60l-10 22H28l48-93Zm0 37-9 20h18l-9-20Z" fill="#171513" fill-rule="evenodd"/>
+  <text x="178" y="116" fill="#262b2f" font-family="Manrope, Segoe UI, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Aster</text>
+</svg>
