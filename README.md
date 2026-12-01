@@ -25,8 +25,8 @@
 
 ## Downloads
 
-- **Installer:** [Aster Setup 1.0.0]([https://github.com/bentcasier-dot/aster-ai-workspace/releases/latest/download/Aster-Setup-1.0.0.exe](https://github.com/bentcasier-dot/aster-ai-workspace/releases/download/v1-0-0/Aster.Setup.exe)) — standard Windows setup with Start menu and desktop shortcuts.
-- **Portable:** [Aster Portable 1.0.0]([https://github.com/bentcasier-dot/aster-ai-workspace/releases/latest/download/Aster-Portable-1.0.0.exe](https://github.com/bentcasier-dot/aster-ai-workspace/releases/download/v1-0-0/Aster.Portable.exe)) — one executable; no installation step.
+- **Installer:** [Aster Setup 1.0.0]([https://github.com/bentcasier-dot/aster-ai-workspace/releases/latest/download/Aster-Setup-1.0.0.exe](https://github.com/bentcasier-dot/aster-ai-workspace/releases/download/v1-0-0/Aster.Setup.exe) — standard Windows setup with Start menu and desktop shortcuts.
+- **Portable:** [Aster Portable 1.0.0]([https://github.com/bentcasier-dot/aster-ai-workspace/releases/latest/download/Aster-Portable-1.0.0.exe](https://github.com/bentcasier-dot/aster-ai-workspace/releases/download/v1-0-0/Aster.Portable.exe) — one executable; no installation step.
 
 Cloud providers require API keys and may charge for API usage. Ollama can be used without cloud keys. Aster is not code-signed, so Windows may show its standard first-run publisher notice.
 
